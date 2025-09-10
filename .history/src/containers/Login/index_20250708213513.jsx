@@ -1,0 +1,18 @@
+import { Container } from './styles';
+import Logo from '../../assets/images/logo.svg';
+
+export function Login() {
+    return (
+      <Container>
+        <LeftContainer>
+          <img src={Logo} alt="logo-devburguer" />
+        </LeftContainer>
+
+        <RightContainer>
+          <title>
+            Olá, seja bem vindo ao Dev Burguer! Acesse com seu Login e senha.
+          </title>
+        </RightContainer>
+      </Container>
+    );
+    }

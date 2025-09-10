@@ -1,0 +1,18 @@
+import styled from 'styled-components';
+
+import BannerHome from '../../assets/BannerHome.svg'
+
+export const Banner = styled.div``;
+
+export const Container = styled.section`
+background: url('${BannerHome}');
+background-size: cover;
+background-position: center;
+height:480px;
+
+h1{
+    font-family: 'Road Rage',  sans-serif;
+}
+`;
+
+export const Content = styled.div``;

@@ -1,0 +1,17 @@
+import styled from 'styled-components';
+import BackgroundLogin from '../../assets/images/background-login.jpg';
+
+export const Container = styled.div`
+display: flex;
+height: 100vh;
+width: 100vw;
+`;
+export const LeftContainer = styled.div`
+background
+`;
+export const RightContainer = styled.div``;
+export const Title = styled.h2``;
+export const Form = styled.form``;
+export const InputContainer = styled.div``;
+export const Link = styled.a``;
+export const Button = styled.button``;

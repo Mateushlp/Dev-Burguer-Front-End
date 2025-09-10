@@ -1,0 +1,13 @@
+import styled from 'styled-components';
+
+export const Container = styled.div`
+  display: flex;
+  `;
+
+export const LeftContainer = styled.div``;
+
+export const RightContainer = styled.div``;
+  
+export const Title = styled.h2``;
+
+export const form = styled.form``;
